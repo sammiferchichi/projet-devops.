@@ -23,8 +23,7 @@ sh 'docker rm -f projet-devops-container || true'
 
 echo 'Lancement de la nouvelle version'
 
-sh 'docker run -d --name projet-devops-container -p 8082:80 projet-
-devops:latest'
+sh 'docker run -d --name projet-devops-container -p 8082:80 projet-devops:latest'
 
 }
 }
